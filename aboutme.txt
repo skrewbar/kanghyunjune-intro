@@ -1,0 +1,4 @@
+이름: 강현준
+학번: 20262272
+관심분야: CP (Competitive Programming)
+여름방학 목표: UCPC 본선 진출
